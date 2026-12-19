@@ -2,9 +2,9 @@
 
 An [Omarchy](https://omarchy.org/) theme built on the IBM CGA's palette 1 in high intensity: black, cyan, magenta and white.
 
-![CGA theme preview](preview.png)
+![Terminal, btop, Neovim and lazygit in the CGA theme](preview.png)
 
-![Terminal, btop, Neovim and lazygit in the CGA theme](preview-shell.png)
+![The default CGA wallpaper, a Quattro rally car](preview-quattro.png)
 
 ## Install
 
@@ -55,8 +55,8 @@ Omarchy generates the terminal, editor, btop and shell configs from `colors.toml
 | `colors.toml`            | Palette and Hyprland window border colors                     |
 | `icons.theme`            | Icon theme (`Yaru-magenta-dark`)                              |
 | `unlock.png`             | Lock screen logo, letters alternating cyan, magenta and white |
-| `preview.png`            | Theme picker image                                            |
-| `preview-shell.png`      | Screenshot of terminal apps in the theme (README only)        |
+| `preview.png`            | Theme picker image: terminal apps in the theme                |
+| `preview-quattro.png`    | The default wallpaper (README only)                           |
 | `preview-wallpapers.png` | Screenshot of the background switcher (README only)           |
 | `preview-plymouth.png`   | Plymouth boot screen preview (README only)                    |
 | `backgrounds/`           | 15 wallpapers, 3840×2160, using only the four CGA colors      |

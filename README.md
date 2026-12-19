@@ -74,3 +74,8 @@ shrinks to whole pixels at 2560×1440 (4) and 1920×1080 (3), so the dithering s
 on 4K, 1440p and 1080p screens. Other resolutions get a slightly soft image.
 
 The wallpaper images belong to their original authors.
+
+## License
+
+The theme is released under the [MIT License](LICENSE). The wallpaper images are not
+covered by it: they belong to their original authors.
